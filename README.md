@@ -26,3 +26,29 @@ Javaで作成したオセロ（リバーシ）ゲームです。
 ---
 
 ## ディレクトリ構成
+othello-main/
+├── ap25unit1/
+│ ├── ap25/
+│ │ ├── Board.java
+│ │ ├── Color.java
+│ │ ├── Move.java
+│ │ └── Player.java
+│ └── myplayer/
+│ ├── MyBoard.java
+│ ├── MyBoardFormatter.java
+│ ├── MyGame.java
+│ ├── MyPlayer.java
+│ └── RandomPlayer.java
+└── README.md
+
+
+- `ap25/` : オセロの基本機能（盤面管理、合法手判定、石の反転処理など）
+- `myplayer/` : ゲーム実行クラス、ランダムプレイヤー、自作プレイヤー（AI）など
+
+## コンパイル方法
+
+プロジェクト内の `ap25unit1` フォルダに移動し、以下を実行します。
+
+```bash
+cd ap25unit1
+javac ap25/*.java myplayer/*.java
